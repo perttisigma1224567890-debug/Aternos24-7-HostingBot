@@ -1,7 +1,7 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "imgonnacream",
+    "username": "M10smpguard",
     "password": "",
     "type": "offline"
   },
@@ -30,10 +30,7 @@
       "enabled": true,
       "repeat": true,
       "repeat-delay": 120,
-      "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
-        "I like to play Minecraft!"
+      "messages": false
       ]
     },
     "chat-log": true,
@@ -78,8 +75,8 @@
     "place-night": false
   },
   "discord": {
-    "enabled": false,
-    "webhookUrl": "YOUR_DISCORD_WEBHOOK_URL_HERE",
+    "enabled": true,
+    "webhookUrl": "https://discord.com/api/webhooks/1586399522043600966/6pA7-fhY9EkbFLnHOU9OzilBavWaefX6AGpZC2Wo7avaCYnlHupNfZcLYL9fQ1sGhMjS",
     "events": {
       "connect": true,
       "disconnect": true,
@@ -87,6 +84,6 @@
     }
   },
   "chat": {
-    "respond": true
+    "respond": false
   }
 }
